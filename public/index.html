@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Web Agent OS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <h1>> UNIVERSAL_AGENT_OS</h1>
+            </div>
+        </header>
+
+        <div style="display: flex; gap: 10px; margin-bottom: 20px; background: #111; padding: 15px; border: 1px solid #14532d; border-radius: 6px;">
+            <input type="text" id="target-url" placeholder="Enter URL " style="flex: 1; background: #000; color: #4ade80; border: 1px solid #14532d; padding: 10px; outline: none; font-family: inherit;">
+            <input type="text" id="target-goal" placeholder="Enter Goal " style="flex: 2; background: #000; color: #4ade80; border: 1px solid #14532d; padding: 10px; outline: none; font-family: inherit;">
+            <button id="start-btn">EXECUTE</button>
+        </div>
+
+        <main class="dashboard">
+            <div class="panel terminal-panel">
+                <div class="panel-header">
+                    <div class="dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <span class="title">agent_execution_logs.sh</span>
+                </div>
+                <div id="terminal-output" class="terminal-output">
+                    <div class="log system">Waiting for command input...</div>
+                </div>
+            </div>
+
+            <div class="panel visual-panel">
+                <div class="panel-header text-header">
+                    <span>EXECUTION ARTIFACTS</span>
+                </div>
+                <div id="gallery" class="gallery">
+                    <p class="empty-text">No visual artifacts generated yet.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
